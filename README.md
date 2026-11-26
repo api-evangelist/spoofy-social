@@ -1,4 +1,4 @@
-# spoofy-social
+# Spoofy
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,147 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-spoofy-social is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://spoofy.social/
+Spoofy is a social media growth platform that sells followers, likes, views, and members for profiles, posts, or channels across dozens of platforms. Users can paste a link or handle, receive a quote, and place orders to boost their online presence. The service supports platforms like YouTube, Instagram, TikTok, Facebook, X, and many others, offering automated delivery and payment via stablecoins or major cryptocurrencies.
+
+**Areas:** Social Media · Marketing · Growth · Automation · Cryptocurrency
+
+## Spoofy on APIs.io
+
+Everything profiled for Spoofy is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/spoofy-social/](https://apis.io/providers/spoofy-social/)** — or go straight to one of the APIs or properties below.
+
+### APIs (12)
+
+- [Spoofy Account API](https://apis.io/apis/spoofy-social/spoofy-social-account-api/) — Balance.
+- [Spoofy API keys API](https://apis.io/apis/spoofy-social/spoofy-social-api-keys-api/) — Create and revoke keys. Signed-in dashboard session only — a key cannot mint keys.
+- [Spoofy Automations API](https://apis.io/apis/spoofy-social/spoofy-social-automations-api/) — Spread an order over hours or days, start it at a set time, repeat it, split it past one order's max, run a campaign of several steps, keep a count above a…
+- [Spoofy Cart API](https://apis.io/apis/spoofy-social/spoofy-social-cart-api/) — Put several orders together — several services, one link or several — and pay for all of them in one go. The web app’s cart: what you add here shows there,…
+- [Spoofy Catalog API](https://apis.io/apis/spoofy-social/spoofy-social-catalog-api/) — What can be bought, for which link, at what price. No auth needed.
+- [Spoofy Delivery plans API](https://apis.io/apis/spoofy-social/spoofy-social-delivery-plans-api/) — Views on your TikTok video delivered in small steps and counted on the video's public page every 2 minutes — along your own curve (the views you want in…
+- [Spoofy Deposits API](https://apis.io/apis/spoofy-social/spoofy-social-deposits-api/) — Top up the balance with stablecoins — USDC, USDT or USDG, on the networks that are switched on — sent to your own deposit address. 1 coin = $1. Where they…
+- [Spoofy Meta API](https://apis.io/apis/spoofy-social/spoofy-social-meta-api/) — This document.
+- [Spoofy Orders API](https://apis.io/apis/spoofy-social/spoofy-social-orders-api/) — Place, read and cancel orders — one at a time, or several paid together (`/orders/batch`). Spends balance.
+- [Spoofy Saved links API](https://apis.io/apis/spoofy-social/spoofy-social-saved-links-api/) — Links you pasted or ordered for, remembered so the next order is a tap: pinned first, then the most recent. Rename, pin or hide them.
+- [Spoofy SMM Compatible API](https://apis.io/apis/spoofy-social/spoofy-social-smm-compatible-api/) — The SMM-standard `key` + `action` endpoint.
+- [Spoofy Webhooks API](https://apis.io/apis/spoofy-social/spoofy-social-webhooks-api/) — Signed event delivery to your endpoint. Session only.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Spoofy Social Webhooks](https://apis.io/asyncapis/spoofy-social/spoofy-social-webhooks/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Spoofy Agentic Access](https://apis.io/agentic-access/spoofy-social/spoofy-social-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [Automation](https://apis.io/schemas/spoofy-social/spoofy-social-automation/)
+- [AutomationCreate](https://apis.io/schemas/spoofy-social/spoofy-social-automation-create/)
+- [AutomationSettingsChange](https://apis.io/schemas/spoofy-social/spoofy-social-automation-settings-change/)
+- [DepositMethod](https://apis.io/schemas/spoofy-social/spoofy-social-deposit-method/)
+- [Order](https://apis.io/schemas/spoofy-social/spoofy-social-order/)
+- [Service](https://apis.io/schemas/spoofy-social/spoofy-social-service/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Spoofy Social Context](https://apis.io/jsonld/spoofy-social/spoofy-social-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Spoofy API Rules](https://apis.io/rules/spoofy-social/spoofy-social-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Spoofy Authentication](https://apis.io/security/spoofy-social/spoofy-social-authentication/)
+- [Spoofy Domain Security](https://apis.io/security/spoofy-social/spoofy-social-domain-security/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Spoofy Rate Limits](https://apis.io/rate-limits/spoofy-social/spoofy-social-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://spoofy.social/)
+- [Documentation](https://spoofy.social/llms.txt)
+- [Getting started](https://spoofy.social/developers#quickstart)
+- [API reference](https://spoofy.social/api/v1/openapi.json)
+- [Pricing](https://spoofy.social/help/plans-for-new-posts)
+- [Support](https://spoofy.social/help)
+- [Blog](https://spoofy.social/articles)
+- [Terms of service](https://spoofy.social/terms)
+- [Privacy policy](https://spoofy.social/privacy)
+
+## API Evangelist rating
+
+**Kin Score 60.2** — strong · rubric 0.28.0 · scored 2026-11-25
+
+| Facet | Score |
+|---|---|
+| Discoverability | 65.0 |
+| Contract quality | 72.1 |
+| Contract governance | 79.1 |
+| Operational transparency | 32.9 |
+| Developer ergonomics | 70.7 |
+| Access clarity | 36.2 |
+
+**Agent readiness 74.1** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | verified |
+| Event Surface Described | unknown |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | yes |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/spoofy-social/](https://apis.io/providers/spoofy-social/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Spoofy: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/spoofy-social/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
